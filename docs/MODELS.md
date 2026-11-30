@@ -1,11 +1,11 @@
 # Voice catalog
 
-*Auto-generated from `catalog/v1/models.json` on 2026-11-23 by `tools/catalog/build_model_list.py` (run from the weekly [catalog-refresh](../.github/workflows/catalog-refresh.yml) workflow). Do not edit by hand — the next refresh will overwrite your changes.*
+*Auto-generated from `catalog/v1/models.json` on 2026-11-30 by `tools/catalog/build_model_list.py` (run from the weekly [catalog-refresh](../.github/workflows/catalog-refresh.yml) workflow). Do not edit by hand — the next refresh will overwrite your changes.*
 
 ## Summary
 
-- **632 voices** across **8 model families**
-- **136 languages** covered
+- **625 voices** across **8 model families**
+- **135 languages** covered
 - Bundle size: 13–635 MB (median 36 MB)
 - **6 voices** support reference-audio cloning
 
@@ -13,16 +13,16 @@
 
 | Family | Voices | Notes |
 |---|---:|---|
-| **piper** | 536 | Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, sub-second on a 2020+ phone, ~70 languages covered. |
+| **piper** | 530 | Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, sub-second on a 2020+ phone, ~70 languages covered. |
 | **kokoro** | 6 | Higher-quality multilingual VITS variant (Kokoro-82M). 80–360 MB per voice; English bundles ship 1–50 speakers in a single model. |
 | **kitten** | 7 | Tiny English-only VITS distillations tuned for low-end phones. <60 MB, fastest synthesis on the catalog. |
 | **matcha** | 5 | Diffusion-based Matcha-TTS voices. Ships a vocoder side-asset alongside the main weights — Browse handles the dual download. |
 | **supertonic** | 2 | Newest (2026) multilingual model from Supertone. Single 100–200 MB bundle covering ~30 languages × 10 speakers. |
 | **zipvoice** | 4 | Flow-matching voice-cloning model. Accepts a reference clip + transcript and synthesises the target text in the cloned voice. |
 | **pocket** | 2 | Compact voice-cloning model. Same reference-audio API as ZipVoice but with a smaller voice-embedding cache and lighter weights. |
-| **vits** | 70 | _(family blurb pending — add to `FAMILY_BLURB`)_ |
+| **vits** | 69 | _(family blurb pending — add to `FAMILY_BLURB`)_ |
 
-## piper (536)
+## piper (530)
 
 Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, sub-second on a 2020+ phone, ~70 languages covered.
 
@@ -54,7 +54,6 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Alma | sv, se | 1 | 21 MB | mid | medium | — | MIT |
 | Amir | fa-IR | 1 | 67 MB | mid | medium | — | MIT |
 | Amir | fa, ir | 1 | 36 MB | mid | medium | — | MIT |
-| Amir | fa, ir | 1 | 21 MB | mid | medium | — | MIT |
 | Amy | en-US | 1 | 67 MB | low | low | — | MIT |
 | Amy | en, us | 1 | 36 MB | mid | low | — | MIT |
 | Amy | en, us | 1 | 21 MB | mid | low | — | MIT |
@@ -141,7 +140,6 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Edresson | pt, br | 1 | 36 MB | mid | low | — | MIT |
 | Edresson | pt, br | 1 | 21 MB | mid | low | — | MIT |
 | Eva_k | de-DE | 1 | 27 MB | low | x_low | — | MIT |
-| Eva_k | de, de | 1 | 17 MB | mid | x_low | — | MIT |
 | Eva_k | de, de | 1 | 13 MB | mid | x_low | — | MIT |
 | Faber | pt-BR | 1 | 67 MB | mid | medium | — | MIT |
 | Faber | pt, br | 1 | 36 MB | mid | medium | — | MIT |
@@ -151,12 +149,10 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Fasih | ur, pk | 1 | 21 MB | mid | medium | — | MIT |
 | Ganji | fa-IR | 1 | 67 MB | mid | medium | — | MIT |
 | Ganji | fa, ir | 1 | 36 MB | mid | medium | — | MIT |
-| Ganji | fa, ir | 1 | 21 MB | mid | medium | — | MIT |
 | Ganji_adabi | fa-IR | 1 | 67 MB | mid | medium | — | MIT |
 | Ganji_adabi | fa, ir | 1 | 36 MB | mid | medium | — | MIT |
 | Ganji_adabi | fa, ir | 1 | 21 MB | mid | medium | — | MIT |
 | Gilles | fr-FR | 1 | 67 MB | low | low | — | MIT |
-| Gilles | fr, fr | 1 | 36 MB | mid | low | — | MIT |
 | Gilles | fr, fr | 1 | 21 MB | mid | low | — | MIT |
 | Glados | de-DE | 1 | 116 MB | high | — | — | MIT |
 | Glados | de-DE | 1 | 67 MB | low | — | — | MIT |
@@ -183,7 +179,6 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Harri | fi, fi | 1 | 21 MB | mid | medium | — | MIT |
 | Hfc_female | en-US | 1 | 67 MB | mid | medium | — | MIT |
 | Hfc_female | en, us | 1 | 36 MB | mid | medium | — | MIT |
-| Hfc_female | en, us | 1 | 21 MB | mid | medium | — | MIT |
 | Hfc_male | en-US | 1 | 67 MB | mid | medium | — | MIT |
 | Hfc_male | en, us | 1 | 36 MB | mid | medium | — | MIT |
 | Hfc_male | en, us | 1 | 21 MB | mid | medium | — | MIT |
@@ -204,7 +199,7 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Jenny_dioco | en-GB | 1 | 67 MB | mid | medium | — | MIT |
 | Jenny_dioco | en, gb | 1 | 36 MB | mid | medium | — | MIT |
 | Jenny_dioco | en, gb | 1 | 21 MB | mid | medium | — | MIT |
-| Jirka | cs-CZ | 1 | 67 MB | low | low | — | MIT |
+| Jirka | cs, cz | 1 | 67 MB | low | low | — | MIT |
 | Jirka | cs, cz | 1 | 36 MB | mid | low | — | MIT |
 | Jirka | cs, cz | 1 | 21 MB | mid | low | — | MIT |
 | Jirka | cs-CZ | 1 | 67 MB | mid | medium | — | MIT |
@@ -232,7 +227,7 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Kerstin | de-DE | 1 | 67 MB | low | low | — | MIT |
 | Kerstin | de, de | 1 | 36 MB | mid | low | — | MIT |
 | Kerstin | de, de | 1 | 21 MB | mid | low | — | MIT |
-| Kristin | en-US | 1 | 67 MB | mid | medium | — | MIT |
+| Kristin | en, us | 1 | 67 MB | mid | medium | — | MIT |
 | Kristin | en, us | 1 | 36 MB | mid | medium | — | MIT |
 | Kristin | en, us | 1 | 21 MB | mid | medium | — | MIT |
 | Kusal | en-US | 1 | 67 MB | mid | medium | — | MIT |
@@ -298,7 +293,7 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Natia | ka-GE | 1 | 67 MB | mid | medium | — | MIT |
 | Natia | ka, ge | 1 | 36 MB | mid | medium | — | MIT |
 | Natia | ka, ge | 1 | 21 MB | mid | medium | — | MIT |
-| News_tts | id-ID | 1 | 67 MB | mid | medium | — | MIT |
+| News_tts | id, id | 1 | 67 MB | mid | medium | — | MIT |
 | News_tts | id, id | 1 | 36 MB | mid | medium | — | MIT |
 | News_tts | id, id | 1 | 21 MB | mid | medium | — | MIT |
 | Norman | en-US | 1 | 67 MB | mid | medium | — | MIT |
@@ -335,7 +330,6 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Piper (65 speakers) | vi-VN | 65 | 33 MB | low | x_low | — | MIT |
 | Piper (7 speakers) | cy-GB | 7 | 80 MB | mid | medium | — | MIT |
 | Piper (8 speakers) | de-DE | 8 | 80 MB | mid | medium | — | MIT |
-| Piper (8 speakers) | en-GB | 8 | 80 MB | mid | — | — | MIT |
 | Piper (904 speakers) | en-US | 904 | 131 MB | high | high | — | MIT |
 | Piper (904 speakers) | en-US | 904 | 82 MB | mid | medium | — | MIT |
 | Pratham | hi-IN | 1 | 67 MB | mid | medium | — | MIT |
@@ -431,11 +425,11 @@ Compact VITS-based voices from the rhasspy/piper project. 10–60 MB per voice, 
 | Speaker_0 | en, gb | 1 | 36 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 21 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 36 MB | mid | — | — | MIT |
-| Speaker_0 | en, gb | 1 | 21 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 42 MB | mid | medium | — | MIT |
 | Speaker_0 | en, gb | 1 | 23 MB | mid | medium | — | MIT |
 | Speaker_0 | en, gb | 1 | 42 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 24 MB | mid | — | — | MIT |
+| Speaker_0 | en, gb | 1 | 80 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 80 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 42 MB | mid | — | — | MIT |
 | Speaker_0 | en, gb | 1 | 24 MB | mid | — | — | MIT |
@@ -633,7 +627,7 @@ Compact voice-cloning model. Same reference-audio API as ZipVoice but with a sma
 | Speaker_0 · 🎤 cloning | en | 1 | 168 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 · 🎤 cloning | en | 1 | 98 MB | mid | — | — | Apache-2.0 |
 
-## vits (70)
+## vits (69)
 
 | Title | Languages | Speakers | Size | Tier | Quality | RTF | License |
 |---|---|---:|---:|---|---|---:|---|
@@ -656,7 +650,6 @@ Compact voice-cloning model. Same reference-audio API as ZipVoice but with a sma
 | Speaker_0 | lv, cv | 1 | 67 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 | mt, cv | 1 | 67 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 | nl | 1 | 67 MB | mid | — | — | Apache-2.0 |
-| Speaker_0 | pl | 1 | 67 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 | pt, cv | 1 | 67 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 | ro, cv | 1 | 67 MB | mid | — | — | Apache-2.0 |
 | Speaker_0 | sk, cv | 1 | 67 MB | mid | — | — | Apache-2.0 |

@@ -3915,24 +3915,24 @@
       "id": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11",
       "languages": [
         "ar",
-        "cs",
-        "hr",
         "bg",
         "da",
+        "cs",
+        "hr",
         "nl",
         "en-US",
-        "fi",
         "et",
+        "fi",
         "fr-FR",
         "de-DE",
-        "el",
         "hi",
+        "el",
         "hu",
         "id",
-        "it-IT",
         "ja-JP",
-        "ko-KR",
+        "it-IT",
         "lv",
+        "ko-KR",
         "lt",
         "pl",
         "pt",
@@ -3941,9 +3941,9 @@
         "sk",
         "sl",
         "es-ES",
-        "tr",
         "sv",
         "uk",
+        "tr",
         "vi"
       ],
       "license": "openrail",
@@ -6207,30 +6207,6 @@
     {
       "approxSizeMb": 67,
       "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-coqui-pl-mai_female.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "vits",
-      "id": "vits-coqui-pl-mai_female",
-      "languages": [
-        "pl"
-      ],
-      "license": "Apache-2.0",
-      "sampleRateHz": 24000,
-      "sha256": "e9056e10ee984d2c731f30727921dac9d95f5e0f39a79cb70200eac0a1ae7cef",
-      "speakers": [
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 0,
-          "name": "speaker_0"
-        }
-      ],
-      "tier": "mid",
-      "title": "Speaker_0"
-    },
-    {
-      "approxSizeMb": 67,
-      "available": true,
       "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-coqui-pt-cv.tar.bz2",
       "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
       "family": "vits",
@@ -7830,13 +7806,13 @@
       "family": "piper",
       "id": "vits-piper-cs_CZ-jirka-low",
       "languages": [
-        "cs-CZ"
+        "cs",
+        "cz"
       ],
       "license": "MIT",
-      "modelFileName": "cs_CZ-jirka-low.onnx",
       "quality": "low",
       "sampleAudioUrl": "https://github.com/HayaiApp/HayaiTTS-samples/releases/download/samples-1/vits-piper-cs_CZ-jirka-low.mp3",
-      "sampleRateHz": 16000,
+      "sampleRateHz": 24000,
       "sha256": "1814c62773ce1b29311b13e7094452d3b7e704e7784a3736510a153f863c3e83",
       "sourceUrl": "https://github.com/rhasspy/piper",
       "speakerSamples": [
@@ -8472,34 +8448,6 @@
         }
       ],
       "tier": "low",
-      "title": "Eva_k"
-    },
-    {
-      "approxSizeMb": 17,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-eva_k-x_low-fp16.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-de_DE-eva_k-x_low-fp16",
-      "languages": [
-        "de",
-        "de"
-      ],
-      "license": "MIT",
-      "quality": "x_low",
-      "sampleRateHz": 24000,
-      "sha256": "81cc5f251d3ffa1d466a41674bfb401bb009c7df05a8645317ae8166a839091d",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "F",
-          "genderConfidence": "inferred",
-          "id": 0,
-          "name": "eva_k"
-        }
-      ],
-      "tier": "mid",
       "title": "Eva_k"
     },
     {
@@ -11035,33 +10983,6 @@
       "title": "Speaker_0"
     },
     {
-      "approxSizeMb": 21,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-miro-high-int8.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-en_GB-miro-high-int8",
-      "languages": [
-        "en",
-        "gb"
-      ],
-      "license": "MIT",
-      "sampleRateHz": 24000,
-      "sha256": "fbb0b15e41cf84c8f6e197ff26a52405b39fc9dc389de565e8a9f6e0e522e130",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 0,
-          "name": "speaker_0"
-        }
-      ],
-      "tier": "mid",
-      "title": "Speaker_0"
-    },
-    {
       "approxSizeMb": 67,
       "author": "Rhasspy / Mike Hansen",
       "available": true,
@@ -11575,12 +11496,12 @@
       "family": "piper",
       "id": "vits-piper-en_GB-southern_english_male-medium",
       "languages": [
-        "en-GB"
+        "en",
+        "gb"
       ],
       "license": "MIT",
-      "modelFileName": "en_GB-southern_english_male-medium.onnx",
       "sampleAudioUrl": "https://github.com/HayaiApp/HayaiTTS-samples/releases/download/samples-0/vits-piper-en_GB-southern_english_male-medium.mp3",
-      "sampleRateHz": 22050,
+      "sampleRateHz": 24000,
       "sha256": "f5525a6fd9a2fc0ab930ea70da6e3bcf207922a9f701acb0324ba2f59e4ca9ba",
       "sourceUrl": "https://github.com/rhasspy/piper",
       "speakerSamples": [
@@ -11631,52 +11552,10 @@
           "genderConfidence": "unknown",
           "id": 0,
           "name": "speaker_0"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 1,
-          "name": "speaker_1"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 2,
-          "name": "speaker_2"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 3,
-          "name": "speaker_3"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 4,
-          "name": "speaker_4"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 5,
-          "name": "speaker_5"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 6,
-          "name": "speaker_6"
-        },
-        {
-          "gender": "U",
-          "genderConfidence": "unknown",
-          "id": 7,
-          "name": "speaker_7"
         }
       ],
       "tier": "mid",
-      "title": "Piper (8 speakers)"
+      "title": "Speaker_0"
     },
     {
       "approxSizeMb": 42,
@@ -13917,37 +13796,6 @@
       "title": "Hfc_female"
     },
     {
-      "approxSizeMb": 21,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-hfc_female-medium-int8.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-en_US-hfc_female-medium-int8",
-      "languages": [
-        "en",
-        "us"
-      ],
-      "license": "MIT",
-      "quality": "medium",
-      "sampleRateHz": 24000,
-      "sha256": "7c467d19054ddf84056a4887a8be75f5f3b2a5d426637b526953a5e488fec5ce",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "F",
-          "genderConfidence": "inferred",
-          "id": 0,
-          "name": "hfc_female"
-        }
-      ],
-      "tags": [
-        "dataset-license:CC-BY-NC-SA-4.0"
-      ],
-      "tier": "mid",
-      "title": "Hfc_female"
-    },
-    {
       "approxSizeMb": 67,
       "author": "Rhasspy / Mike Hansen",
       "available": true,
@@ -14352,17 +14200,17 @@
       "family": "piper",
       "id": "vits-piper-en_US-kristin-medium",
       "languages": [
-        "en-US"
+        "en",
+        "us"
       ],
       "license": "MIT",
-      "modelFileName": "en_US-kristin-medium.onnx",
       "quality": "medium",
       "recommendedUseCases": [
         "narration",
         "dictation"
       ],
       "sampleAudioUrl": "https://github.com/HayaiApp/HayaiTTS-samples/releases/download/samples-2/vits-piper-en_US-kristin-medium.mp3",
-      "sampleRateHz": 22050,
+      "sampleRateHz": 24000,
       "sha256": "c2206f572df2956c50b1ae3367eebce3853c663e890cba8048cd62b1e4dbe6c7",
       "sourceUrl": "https://github.com/rhasspy/piper",
       "speakerSamples": [
@@ -37157,34 +37005,6 @@
       "title": "Amir"
     },
     {
-      "approxSizeMb": 21,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fa_IR-amir-medium-int8.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-fa_IR-amir-medium-int8",
-      "languages": [
-        "fa",
-        "ir"
-      ],
-      "license": "MIT",
-      "quality": "medium",
-      "sampleRateHz": 24000,
-      "sha256": "b79dbf0b6b9629a36fd541bfda83817ec12e2697557d87b918638445971eac46",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "M",
-          "genderConfidence": "inferred",
-          "id": 0,
-          "name": "amir"
-        }
-      ],
-      "tier": "mid",
-      "title": "Amir"
-    },
-    {
       "approxSizeMb": 67,
       "author": "Rhasspy / Mike Hansen",
       "available": true,
@@ -37236,34 +37056,6 @@
       "quality": "medium",
       "sampleRateHz": 24000,
       "sha256": "63a5fa80fbda71c45d3378fd83257c7af1564ee52a63800ed8842b892697d763",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "M",
-          "genderConfidence": "inferred",
-          "id": 0,
-          "name": "ganji"
-        }
-      ],
-      "tier": "mid",
-      "title": "Ganji"
-    },
-    {
-      "approxSizeMb": 21,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fa_IR-ganji-medium-int8.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-fa_IR-ganji-medium-int8",
-      "languages": [
-        "fa",
-        "ir"
-      ],
-      "license": "MIT",
-      "quality": "medium",
-      "sampleRateHz": 24000,
-      "sha256": "2ae4658c3a69ef4f92e09d0014f4af31ca6c95e9ae417de3c34544b5e3a98120",
       "sourceUrl": "https://github.com/rhasspy/piper",
       "speakers": [
         {
@@ -37797,34 +37589,6 @@
         }
       ],
       "tier": "low",
-      "title": "Gilles"
-    },
-    {
-      "approxSizeMb": 36,
-      "author": "Rhasspy / Mike Hansen",
-      "available": true,
-      "bundleUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fr_FR-gilles-low-fp16.tar.bz2",
-      "demoUrl": "https://huggingface.co/spaces/k2-fsa/text-to-speech",
-      "family": "piper",
-      "id": "vits-piper-fr_FR-gilles-low-fp16",
-      "languages": [
-        "fr",
-        "fr"
-      ],
-      "license": "MIT",
-      "quality": "low",
-      "sampleRateHz": 24000,
-      "sha256": "3aa4549e376ce1554d6e77a49381463b7da0ff71222080726aad76b74885dcca",
-      "sourceUrl": "https://github.com/rhasspy/piper",
-      "speakers": [
-        {
-          "gender": "M",
-          "genderConfidence": "inferred",
-          "id": 0,
-          "name": "gilles"
-        }
-      ],
-      "tier": "mid",
       "title": "Gilles"
     },
     {
@@ -39169,13 +38933,13 @@
       "family": "piper",
       "id": "vits-piper-id_ID-news_tts-medium",
       "languages": [
-        "id-ID"
+        "id",
+        "id"
       ],
       "license": "MIT",
-      "modelFileName": "id_ID-news_tts-medium.onnx",
       "quality": "medium",
       "sampleAudioUrl": "https://github.com/HayaiApp/HayaiTTS-samples/releases/download/samples-2/vits-piper-id_ID-news_tts-medium.mp3",
-      "sampleRateHz": 22050,
+      "sampleRateHz": 24000,
       "sha256": "634b0169fe41c368e9fafe128f30647f9e0301e852ce503cd78146db524f1f12",
       "sourceUrl": "https://github.com/rhasspy/piper",
       "speakerSamples": [
